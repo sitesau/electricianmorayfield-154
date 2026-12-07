@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1131,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-154",
+  "project": "electrical-services-morayfield-diy-vs-professional-0c475a211e9e",
+  "parent_t1_ref": "electricianmorayfield-003",
+  "node_role": "buffer",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrical services morayfield diy vs professional",
+  "intended_url": "https://aumedia.neocities.org/electrical-services-morayfield-diy-vs-professional-0c475a211e9e/",
+  "tier": "T2",
+  "writeback_nonce": "9c0662139b805750",
+  "links": [
+    {
+      "target_url": "https://electrical-services-morayfield-electricianmorayfield-003-fe5b1e.gitlab.io/",
+      "anchor": "this electrical services morayfield resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
